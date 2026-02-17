@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="skillGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a4c639;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Server stack -->
+  <!-- Top server -->
+  <rect x="18" y="18" width="44" height="16" rx="2" fill="url(#skillGrad2)" stroke="#fff" stroke-width="1"/>
+  <rect x="22" y="21" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  <rect x="33" y="21" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  <rect x="44" y="21" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  
+  <!-- Middle server -->
+  <rect x="18" y="38" width="44" height="16" rx="2" fill="#00d4ff" stroke="#fff" stroke-width="1" opacity="0.7"/>
+  <rect x="22" y="41" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  <rect x="33" y="41" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  <rect x="44" y="41" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  
+  <!-- Bottom server -->
+  <rect x="18" y="58" width="44" height="16" rx="2" fill="#a4c639" stroke="#fff" stroke-width="1" opacity="0.7"/>
+  <rect x="22" y="61" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  <rect x="33" y="61" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  <rect x="44" y="61" width="8" height="4" fill="#1a1f3a" opacity="0.7"/>
+  
+  <!-- Connection lines -->
+  <line x1="40" y1="34" x2="40" y2="38" stroke="url(#skillGrad2)" stroke-width="1.5" opacity="0.5"/>
+  <line x1="40" y1="54" x2="40" y2="58" stroke="url(#skillGrad2)" stroke-width="1.5" opacity="0.5"/>
+</svg>

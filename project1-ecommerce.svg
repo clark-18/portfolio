@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#bgGradient)"/>
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#a4c639;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Shopping Cart -->
+  <g transform="translate(150, 100)">
+    <!-- Cart Body -->
+    <path d="M -50 -20 L -40 20 Q -40 30 -30 30 L 50 30 Q 60 30 60 20 L 70 -20 Z" fill="#00d4ff" stroke="#a4c639" stroke-width="2"/>
+    
+    <!-- Cart Handle -->
+    <path d="M -30 -20 Q -20 -50 20 -50 Q 40 -50 50 -20" fill="none" stroke="#a4c639" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Items in cart -->
+    <rect x="-35" y="-5" width="8" height="15" fill="#a4c639" opacity="0.7"/>
+    <rect x="-20" y="0" width="8" height="20" fill="#a4c639" opacity="0.7"/>
+    <rect x="-5" y="-2" width="8" height="18" fill="#a4c639" opacity="0.7"/>
+    <rect x="10" y="2" width="8" height="16" fill="#a4c639" opacity="0.7"/>
+    
+    <!-- Wheels -->
+    <circle cx="-25" cy="35" r="6" fill="#00d4ff" stroke="#a4c639" stroke-width="2"/>
+    <circle cx="35" cy="35" r="6" fill="#00d4ff" stroke="#a4c639" stroke-width="2"/>
+    
+    <!-- Price tag -->
+    <circle cx="55" cy="-15" r="12" fill="#ff6b9d"/>
+    <text x="55" y="-10" text-anchor="middle" font-size="14" fill="white" font-weight="bold">$</text>
+  </g>
+</svg>

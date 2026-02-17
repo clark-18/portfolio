@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="skillGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a4c639;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Wrench -->
+  <g transform="translate(40, 40)">
+    <!-- Handle -->
+    <rect x="-25" y="-4" width="35" height="8" rx="4" fill="url(#skillGrad4)" stroke="#fff" stroke-width="1"/>
+    
+    <!-- Head -->
+    <circle cx="15" cy="0" r="10" fill="url(#skillGrad4)" stroke="#fff" stroke-width="1"/>
+    <circle cx="15" cy="0" r="6" fill="#1a1f3a"/>
+    
+    <!-- Gear teeth -->
+    <line x1="0" y1="-12" x2="0" y2="-18" stroke="url(#skillGrad4)" stroke-width="2" stroke-linecap="round"/>
+    <line x1="12" y1="-6" x2="16" y2="-12" stroke="url(#skillGrad4)" stroke-width="2" stroke-linecap="round"/>
+    <line x1="12" y1="6" x2="16" y2="12" stroke="url(#skillGrad4)" stroke-width="2" stroke-linecap="round"/>
+    <line x1="0" y1="12" x2="0" y2="18" stroke="url(#skillGrad4)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Container boxes in background -->
+  <g opacity="0.4">
+    <rect x="12" y="12" width="14" height="14" fill="#00d4ff" stroke="url(#skillGrad4)" stroke-width="1"/>
+    <rect x="54" y="12" width="14" height="14" fill="#a4c639" stroke="url(#skillGrad4)" stroke-width="1"/>
+  </g>
+</svg>

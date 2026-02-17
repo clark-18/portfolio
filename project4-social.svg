@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#bgGradient)"/>
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#a4c639;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Network/Social Media API -->
+  <g transform="translate(150, 100)">
+    <!-- Center node -->
+    <circle cx="0" cy="0" r="12" fill="#ff6b9d" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="0" cy="0" r="8" fill="#ff6b9d" opacity="0.7"/>
+    
+    <!-- Connection lines -->
+    <line x1="0" y1="0" x2="-50" y2="-40" stroke="#00d4ff" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="50" y2="-35" stroke="#a4c639" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="40" y2="45" stroke="#00d4ff" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="-45" y2="50" stroke="#a4c639" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="0" y2="-55" stroke="#00d4ff" stroke-width="2" opacity="0.6"/>
+    
+    <!-- Outer nodes with person icons -->
+    <!-- Node 1 -->
+    <circle cx="-50" cy="-40" r="10" fill="#00d4ff" stroke="#a4c639" stroke-width="1.5"/>
+    <circle cx="-50" cy="-44" r="3" fill="#1a1f3a"/>
+    <path d="M -53 -40 L -47 -40 L -47 -37 L -53 -37 Z" fill="#1a1f3a"/>
+    
+    <!-- Node 2 -->
+    <circle cx="50" cy="-35" r="10" fill="#a4c639" stroke="#00d4ff" stroke-width="1.5"/>
+    <circle cx="50" cy="-39" r="3" fill="#1a1f3a"/>
+    <path d="M 47 -35 L 53 -35 L 53 -32 L 47 -32 Z" fill="#1a1f3a"/>
+    
+    <!-- Node 3 -->
+    <circle cx="40" cy="45" r="10" fill="#00d4ff" stroke="#a4c639" stroke-width="1.5"/>
+    <circle cx="40" cy="41" r="3" fill="#1a1f3a"/>
+    <path d="M 37 45 L 43 45 L 43 48 L 37 48 Z" fill="#1a1f3a"/>
+    
+    <!-- Node 4 -->
+    <circle cx="-45" cy="50" r="10" fill="#a4c639" stroke="#00d4ff" stroke-width="1.5"/>
+    <circle cx="-45" cy="46" r="3" fill="#1a1f3a"/>
+    <path d="M -48 50 L -42 50 L -42 53 L -48 53 Z" fill="#1a1f3a"/>
+    
+    <!-- Node 5 -->
+    <circle cx="0" cy="-55" r="10" fill="#00d4ff" stroke="#a4c639" stroke-width="1.5"/>
+    <circle cx="0" cy="-59" r="3" fill="#1a1f3a"/>
+    <path d="M -3 -55 L 3 -55 L 3 -52 L -3 -52 Z" fill="#1a1f3a"/>
+  </g>
+</svg>

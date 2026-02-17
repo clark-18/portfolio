@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="expGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a4c639;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Briefcase -->
+  <rect x="15" y="25" width="50" height="35" rx="3" fill="url(#expGrad)" stroke="#fff" stroke-width="1.5"/>
+  <!-- Handle -->
+  <path d="M 25 25 Q 40 8 55 25" fill="none" stroke="url(#expGrad)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Divider -->
+  <line x1="40" y1="25" x2="40" y2="60" stroke="#fff" stroke-width="1" opacity="0.5"/>
+  <!-- Badge -->
+  <circle cx="65" cy="15" r="10" fill="#ff6b9d"/>
+  <text x="65" y="19" text-anchor="middle" font-size="12" fill="white" font-weight="bold">+</text>
+</svg>

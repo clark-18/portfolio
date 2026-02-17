@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#bgGradient)"/>
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#a4c639;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Weather App -->
+  <g transform="translate(150, 100)">
+    <!-- Phone frame -->
+    <rect x="-35" y="-50" width="70" height="90" rx="8" fill="#1a1f3a" stroke="#00d4ff" stroke-width="2.5"/>
+    
+    <!-- Phone screen -->
+    <rect x="-30" y="-45" width="60" height="80" rx="6" fill="#0a0e27"/>
+    
+    <!-- Status bar -->
+    <rect x="-28" y="-42" width="56" height="6" fill="#1a1f3a"/>
+    
+    <!-- Weather content -->
+    <!-- Sun -->
+    <circle cx="0" cy="-25" r="15" fill="#ff6b9d" opacity="0.8"/>
+    <line x1="0" y1="-45" x2="0" y2="-55" stroke="#ff6b9d" stroke-width="2" stroke-linecap="round"/>
+    <line x1="20" y1="-30" x2="28" y2="-38" stroke="#ff6b9d" stroke-width="2" stroke-linecap="round"/>
+    <line x1="-20" y1="-30" x2="-28" y2="-38" stroke="#ff6b9d" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- Clouds -->
+    <path d="M -15 -8 Q -20 -12 -12 -15 Q -8 -18 -2 -15 Q 2 -18 8 -15 Q 15 -12 10 -8 Z" fill="#a0aec0" opacity="0.6"/>
+    
+    <!-- Temperature -->
+    <text x="0" y="8" text-anchor="middle" font-size="20" fill="#00d4ff" font-weight="bold">28°C</text>
+    
+    <!-- Weather description -->
+    <text x="0" y="20" text-anchor="middle" font-size="10" fill="#a0aec0">Partly Cloudy</text>
+    
+    <!-- Stats -->
+    <line x1="-26" y1="25" x2="26" y2="25" stroke="#2d3748" stroke-width="0.5"/>
+    <text x="-15" y="35" text-anchor="middle" font-size="9" fill="#a0aec0">Humidity: 75%</text>
+    <text x="15" y="35" text-anchor="middle" font-size="9" fill="#a0aec0">Wind: 12 km/h</text>
+  </g>
+</svg>
